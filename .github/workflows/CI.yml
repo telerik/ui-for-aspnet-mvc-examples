@@ -17,10 +17,10 @@ jobs:
       uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
 
     - name: Setup MSBuild
-      uses: microsoft/setup-msbuild@v2
+      uses: microsoft/setup-msbuild@6fb02220983dee41ce7ae257b6f4d8f9bf5ed4ce # v2
 
     - name: Setup NuGet
-      uses: NuGet/setup-nuget@v2.0.1
+      uses: NuGet/setup-nuget@323ab0502cd38fdc493335025a96c8fdb0edc71f # v2.0.1
 
     - name: Restore NuGet Packages for Telerik.Examples.Mvc
       run: nuget restore Telerik.Examples.Mvc/Telerik.Examples.Mvc.sln
